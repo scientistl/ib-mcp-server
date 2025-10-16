@@ -15,7 +15,7 @@ for querying builds between two timestamps.
 ## Requirements
 * Python 3.13+
 * SQLite databases available on your initiator machines
-* 
+
 ---
 ## Installation
 Windows:
