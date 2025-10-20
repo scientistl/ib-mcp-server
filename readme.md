@@ -24,7 +24,7 @@ uv venv ib_mcp --python 3.13
 ib_mcp\Scripts\activate
 uv pip install fastmcp pydantic
 setx IbDbDir "<your-db-dir-here>"
-cd <your-repo>
+cd <repo-dir>
 git clone https://github.com/scientistl/ib-mcp-server.git
 python 
 ```
@@ -35,7 +35,7 @@ source ib_mcp/bin/activate
 uv pip install fastmcp pydantic
 echo 'export IbDbDir=<your-db-dir-here>' >> ~/.bashrc
 source ~/.bashrc
-cd <your-repo>
+cd <repo-dir>
 git clone https://github.com/scientistl/ib-mcp-server.git
 ```
 
